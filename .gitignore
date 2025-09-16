@@ -1,0 +1,59 @@
+# Java / Maven / Spring Boot
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.tmp
+hs_err_pid*.log
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+.history/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+Thumbs.db
+
+# Vim
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+*~
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.*
+
+# OS-specific
+desktop.ini
+
+# Gradle (if used)
+.gradle/
+build/
+
+# Node (if frontend is present)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Others
+bin/
+out/
